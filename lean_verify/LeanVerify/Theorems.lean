@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms billet_reentrancy_blocked
+#print axioms billet_underpaid_rejected
+#print axioms billet_zero_owner_rejected
+#print axioms billet_mint_preserves_cap
+#print axioms billet_mint_conserves_supply_diff
+end LeanVerify
